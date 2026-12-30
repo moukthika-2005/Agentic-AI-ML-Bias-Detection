@@ -1,0 +1,20 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+backend/venv/
+venv/
+.env
+.env.*
+
+# Generated Audit Outputs (keep folder, ignore generated files)
+backend/outputs/*
+!backend/outputs/.gitkeep
+
+# Node / Vite Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
